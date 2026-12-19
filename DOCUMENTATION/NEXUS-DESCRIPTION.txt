@@ -1,0 +1,20 @@
+Custom Kill Counter v1.0 is a modding tool for Diablo II: Resurrected.
+Create your own tiered kill-tracking charms with milestone rewards and a compact in-game HUD.
+
+FEATURES
+- Up to 10 tiers and 10 milestones per tier
+- Configurable rewards and optional difficulty restrictions
+- Small, Large and Grand Charm support with automatic sprite selection
+- 30 charm designs with matching Low-End sprites
+- Horizontal and vertical HUD, configurable colors and visibility
+- Live HUD preview with both orientations and three sample progress states
+- Charm recovery, separate mod configurations and backups
+- Supports clean extracted vanilla data and existing mods
+- Non-spawnable charms with automatic carry1 group allocation
+
+Both HUD orientations intentionally use fixed, compact layouts to ensure a clean and consistent appearance. Additional positioning and sizing options may be introduced in future updates based on community feedback.
+
+REQUIREMENTS
+D2RLoader 1.3.1-beta, extracted mod data and Windows build prerequisites listed in README.txt. This is a source distribution, not a standalone mod. Run BUILD.bat to build the generator and plugin. Back up mod files and saves before use. Intended for offline modding.
+
+Lost charms retain kill progress on recovery, but remaining rewards in the current tier are forfeited. Some aura kills may not count. Existing charms may need replacement after changing charm type.

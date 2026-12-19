@@ -1,0 +1,7068 @@
+{
+  "type": "Widget",
+  "name": "CustomKillsRoot",
+  "fields": {
+    "rect": {
+      "x": 900,
+      "y": -205,
+      "width": 1152,
+      "height": 170
+    },
+    "visible": false
+  },
+  "children": [
+    {
+      "type": "TextBoxWidget",
+      "name": "LoHTitle",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "LoHKills",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 42,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "LoHReward",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 125,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "LoHRewardLocked",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 125,
+          "width": 1152,
+          "height": 42
+        },
+        "visible": false,
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        }
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHBorder",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 101,
+          "width": 1152,
+          "height": 16
+        },
+        "color": [
+          0.4,
+          0.37,
+          0.3,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHBackground",
+      "fields": {
+        "rect": {
+          "x": 2,
+          "y": 103,
+          "width": 1148,
+          "height": 12
+        },
+        "color": [
+          0.07,
+          0.1,
+          0.17,
+          0.95
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHFill",
+      "fields": {
+        "rect": {
+          "x": 2,
+          "y": 103,
+          "width": 1,
+          "height": 12
+        },
+        "color": [
+          0.16,
+          0.4,
+          0.71,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHFull",
+      "fields": {
+        "rect": {
+          "x": 2,
+          "y": 103,
+          "width": 1148,
+          "height": 12
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM0_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM1_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM2_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM3_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM4_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM5_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM6_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM7_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM8_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.48,
+          0.48,
+          0.48,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.9,
+          0.73,
+          0.38,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 84,
+          "width": 12,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 88,
+          "width": 8,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "RectangleWidget",
+      "name": "LoHM9_2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 92,
+          "width": 4,
+          "height": 4
+        },
+        "color": [
+          0.3,
+          0.49,
+          0.66,
+          1
+        ],
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName3",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName4",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName5",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName6",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName7",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName8",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName9",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName10",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName11",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName12",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName13",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName14",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName15",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName16",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName17",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName18",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName19",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName20",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName21",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName22",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName23",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName24",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName25",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName26",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName27",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName28",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName29",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName30",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName31",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName32",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName33",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName34",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName35",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName36",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName37",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName38",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName39",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName40",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName41",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName42",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName43",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName44",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName45",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName46",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName47",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName48",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName49",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName50",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName51",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName52",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName53",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName54",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName55",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName56",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName57",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName58",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName59",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName60",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName61",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName62",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVName63",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward3",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward4",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward5",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward6",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward7",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward8",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward9",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward10",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward11",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward12",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward13",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward14",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward15",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward16",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward17",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward18",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward19",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward20",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward21",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward22",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward23",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward24",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward25",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward26",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward27",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward28",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward29",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward30",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward31",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward32",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward33",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward34",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward35",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward36",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward37",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward38",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward39",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward40",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward41",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward42",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward43",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward44",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward45",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward46",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward47",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward48",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward49",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward50",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward51",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward52",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward53",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward54",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward55",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward56",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward57",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward58",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward59",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward60",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward61",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward62",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVReward63",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked3",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked4",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked5",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked6",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked7",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked8",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked9",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked10",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked11",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked12",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked13",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked14",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked15",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked16",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked17",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked18",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked19",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked20",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked21",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked22",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked23",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked24",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked25",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked26",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked27",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked28",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked29",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked30",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked31",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked32",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked33",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked34",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked35",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked36",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked37",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked38",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked39",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked40",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked41",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked42",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked43",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked44",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked45",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked46",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked47",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked48",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked49",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked50",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked51",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked52",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked53",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked54",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked55",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked56",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked57",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked58",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked59",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked60",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked61",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked62",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVLocked63",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 40
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorRed",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCName",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorLightBlue",
+          "alignment": {
+            "v": "center",
+            "h": "right"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCTier",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "left"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber0_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber0_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber0_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber1_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber1_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber1_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber2_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber2_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber2_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber3_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber3_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber3_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber4_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber4_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber4_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber5_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber5_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber5_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber6_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber6_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber6_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber7_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber7_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber7_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber8_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber8_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber8_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber9_0",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorWhite",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber9_1",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCNumber9_2",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 30
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$SmallFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    },
+    {
+      "type": "TextBoxWidget",
+      "name": "CKCVTier",
+      "fields": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1152,
+          "height": 42
+        },
+        "text": "",
+        "style": {
+          "pointSize": "$MediumFontSize",
+          "fontColor": "$FontColorGoldYellow",
+          "alignment": {
+            "v": "center",
+            "h": "center"
+          },
+          "dropShadow": "$DefaultDropShadow"
+        },
+        "visible": false
+      }
+    }
+  ]
+}

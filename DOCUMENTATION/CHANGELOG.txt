@@ -1,0 +1,10 @@
+1.0 — Initial public release
+- Configurable tiered kill-tracking charms and milestone rewards.
+- Clean extracted mod bootstrap and dynamic ID allocation.
+- Per-mod configuration and backup handling.
+- Charm recovery with retained kills and forfeited current-tier rewards.
+- Three charm types, automatic sprite mapping, 60 bundled sprites.
+- Compact horizontal and vertical HUD, configurable colors and visibility.
+- Focus-stable HUD positioning and simplified settings.
+- Live HUD preview with both orientations and three sample progress states.
+- Non-spawnable CKC charms and automatic conflict-free carry1 group allocation.
