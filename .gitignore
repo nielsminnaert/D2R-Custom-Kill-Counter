@@ -1,0 +1,13 @@
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.pdb
+*.o
+*.log
+*.deps.json
+*.runtimeconfig.json
+CKC-Generator.ini
+CKC_Backups/
+VANILLA_DATA/
